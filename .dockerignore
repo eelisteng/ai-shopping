@@ -1,0 +1,13 @@
+node_modules
+**/node_modules
+dist
+**/dist
+.git
+.gitignore
+data
+*.db
+*.db-*
+.env
+coverage
+.DS_Store
+.node_modules.partial*
