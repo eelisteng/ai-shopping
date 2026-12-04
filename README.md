@@ -11,6 +11,12 @@ A runnable, tested storefront with a React frontend, an Express + TypeScript API
 - **Real persistence** — SQLite tables for products, cart, orders, order items and events; stock decremented atomically at checkout.
 - **One-port production build** — the API also serves the built SPA and handles client-side routing.
 
+## Screenshot
+
+![AI Shop storefront with the local AI engine, shopping assistant and catalog](docs/screenshots/storefront.png)
+
+The main view: plain-language search, the AI assistant panel with prompt suggestions, and the catalog with AI-recommended products.
+
 ## Architecture
 
 ```
